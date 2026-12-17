@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-14)
+## Unreleased (2026-12-17)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`553f0e7`](https://github.com/stdlib-js/stdlib/commit/553f0e7b8480181330a07b3f5667484bf866eafc) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevch` [(#17571)](https://github.com/stdlib-js/stdlib/pull/17571) _(by Kartik)_
 -   [`1ba3724`](https://github.com/stdlib-js/stdlib/commit/1ba37246a4f68a546b4f9d126a9ce6723beaae05) - **refactor:** remove unnecessary generics _(by Athan Reines)_
 -   [`dce1831`](https://github.com/stdlib-js/stdlib/commit/dce18312592c7a86a838fae3f6c594ca2c69f7d0) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
 
@@ -25,9 +26,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 
 </section>
 
